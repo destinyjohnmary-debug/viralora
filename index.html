@@ -1,1 +1,296 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090817">
+<title>VIRALORA — Create Once. Reach Everywhere.</title>
+<meta name="description" content="VIRALORA is your AI-powered social media publishing and growth platform.">
+<style>
+:root {
+  --bg:#090817;
+  --panel:#141329;
+  --purple:#965cff;
+  --blue:#287bff;
+  --white:#fff;
+  --muted:#aaa8c2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--white);
+  font-family:Arial, sans-serif;
+  line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font:inherit}
+nav{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:20px 7%;border-bottom:1px solid #ffffff12;
+  position:sticky;top:0;background:#090817ed;
+  backdrop-filter:blur(15px);z-index:10;
+}
+.logo{font-size:25px;font-weight:900;letter-spacing:1px}
+.logo span{color:#a978ff}
+.navlinks{display:flex;gap:25px;align-items:center;color:var(--muted);font-size:14px}
+.navlinks a:hover{color:white}
+.btn{
+  display:inline-block;padding:12px 22px;border-radius:10px;
+  background:linear-gradient(100deg,var(--purple),var(--blue));
+  color:white;font-weight:bold;border:0;
+}
+.btn:hover{opacity:.88;transform:translateY(-1px)}
+.outline{background:transparent;border:1px solid #ffffff40}
+.hero{
+  min-height:650px;padding:100px 7% 80px;text-align:center;
+  background:radial-gradient(ellipse at 50% 20%,#5126a444,transparent 55%);
+}
+.tag{
+  display:inline-block;border:1px solid #9a65ff66;
+  color:#c7a9ff;padding:8px 15px;border-radius:30px;
+  font-size:12px;margin-bottom:25px;
+}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.08;max-width:900px;margin:auto}
+.gradient{
+  background:linear-gradient(90deg,#bd8aff,#5c9aff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{max-width:650px;margin:25px auto;color:var(--muted);font-size:18px}
+.actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.preview{
+  max-width:900px;margin:65px auto 0;padding:25px;
+  border:1px solid #8c64ff55;border-radius:20px;
+  background:linear-gradient(135deg,#1b1638,#10172d);
+  box-shadow:0 20px 90px #703dff20;
+}
+.preview-top{display:flex;justify-content:space-between;color:#c5b6ed;font-size:13px}
+.preview-screen{
+  margin-top:20px;padding:35px 15px;border-radius:13px;
+  background:#090817;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;
+}
+.social{
+  background:#1b1930;padding:20px 5px;border-radius:12px;
+  color:#ded9f4;font-size:13px;
+}
+.social strong{display:block;font-size:24px;color:#b994ff}
+section{padding:85px 7%}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title h2{font-size:clamp(30px,5vw,43px)}
+.section-title p{color:var(--muted);margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{
+  background:var(--panel);border:1px solid #ffffff13;
+  border-radius:17px;padding:27px;
+}
+.card .symbol{font-size:30px;margin-bottom:15px}
+.card h3{margin-bottom:10px}
+.card p{color:var(--muted);font-size:14px}
+.card:hover{border-color:#9460ff88;transform:translateY(-4px);transition:.2s}
+.demo{background:#111027}
+.generator{
+  max-width:650px;margin:auto;background:var(--panel);
+  padding:28px;border-radius:18px;border:1px solid #ffffff20;
+}
+label{display:block;margin-bottom:8px;font-weight:bold}
+input,textarea{
+  width:100%;padding:14px;border-radius:9px;
+  border:1px solid #ffffff30;background:#090817;
+  color:white;margin-bottom:17px;font:inherit;
+}
+.result{margin-top:20px;color:#c5a7ff;word-break:break-word}
+.prices{align-items:stretch}
+.price{position:relative}
+.price.featured{border:1px solid var(--purple)}
+.price h3{font-size:23px}
+.amount{font-size:35px;font-weight:bold;margin:15px 0}
+.price ul{list-style:none;color:var(--muted);margin:20px 0}
+.price li{padding:7px 0}
+.price li:before{content:"✓ ";color:#a978ff}
+.price .btn{width:100%;text-align:center}
+footer{
+  text-align:center;padding:40px 7%;
+  border-top:1px solid #ffffff18;color:var(--muted);
+}
+footer .logo{color:white;margin-bottom:12px}
+@media(max-width:750px){
+  .navlinks{gap:12px}
+  .navlinks a:not(.btn){display:none}
+  .grid{grid-template-columns:1fr}
+  .preview-screen{grid-template-columns:repeat(2,1fr)}
+  .hero{padding-top:75px}
+  section{padding:65px 6%}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="logo">✦ VIRAL<span>ORA</span></a>
+  <div class="navlinks">
+    <a href="#features">Features</a>
+    <a href="#ai">AI Studio</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#pricing" class="btn">Get Started</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="tag">✦ THE FUTURE OF SOCIAL MEDIA AUTOMATION</div>
+  <h1>Create Once.<br><span class="gradient">Reach Everywhere.</span></h1>
+  <p>
+    One powerful platform for creating, optimizing and
+    distributing your content across social media.
+    Let artificial intelligence help you grow smarter.
+  </p>
+  <div class="actions">
+    <a href="#pricing" class="btn">Explore VIRALORA →</a>
+    <a href="#features" class="btn outline">Discover Features</a>
+  </div>
+
+  <div class="preview">
+    <div class="preview-top">
+      <span>✦ VIRALORA CONTROL CENTRE</span>
+      <span>● Platform preview</span>
+    </div>
+    <div class="preview-screen">
+      <div class="social"><strong>01</strong>TikTok</div>
+      <div class="social"><strong>02</strong>Instagram</div>
+      <div class="social"><strong>03</strong>YouTube</div>
+      <div class="social"><strong>04</strong>Facebook</div>
+    </div>
+    <p style="font-size:13px;margin:15px 0 0;color:#b7a6e8">
+      One upload. Multiple destinations. One control centre.
+    </p>
+  </div>
+</header>
+
+<section id="features">
+  <div class="section-title">
+    <h2>Everything starts <span class="gradient">with one upload.</span></h2>
+    <p>Powerful tools designed to simplify your content journey.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <div class="symbol">🧠</div>
+      <h3>AI Content Intelligence</h3>
+      <p>Analyse content and receive recommendations to improve your videos.</p>
+    </div>
+    <div class="card">
+      <div class="symbol">🚀</div>
+      <h3>Universal Publisher</h3>
+      <p>Prepare content for multiple connected social media platforms.</p>
+    </div>
+    <div class="card">
+      <div class="symbol">#️⃣</div>
+      <h3>Smart Hashtags</h3>
+      <p>Discover relevant hashtags, keywords and engaging captions.</p>
+    </div>
+    <div class="card">
+      <div class="symbol">📅</div>
+      <h3>Smart Scheduling</h3>
+      <p>Organise your content calendar and plan future publications.</p>
+    </div>
+    <div class="card">
+      <div class="symbol">📊</div>
+      <h3>Growth Analytics</h3>
+      <p>Understand views, engagement and content performance.</p>
+    </div>
+    <div class="card">
+      <div class="symbol">🎬</div>
+      <h3>Video Enhancement</h3>
+      <p>Plan subtitles, hooks and platform-specific video improvements.</p>
+    </div>
+  </div>
+</section>
+
+<section id="ai" class="demo">
+  <div class="section-title">
+    <h2>Meet your <span class="gradient">AI Assistant.</span></h2>
+    <p>Try our simple hashtag demonstration.</p>
+  </div>
+  <div class="generator">
+    <label for="topic">What is your video about?</label>
+    <input id="topic" placeholder="Example: Funny Nigerian comedy">
+    <button class="btn" onclick="generateTags()">Generate Hashtags</button>
+    <div id="result" class="result"></div>
+    <p style="font-size:11px;color:#aaa;margin-top:12px">
+      Demonstration only. Live AI recommendations will be connected later.
+    </p>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="section-title">
+    <h2>Choose your <span class="gradient">growth plan.</span></h2>
+    <p>Start free. Upgrade when you're ready.</p>
+  </div>
+  <div class="grid prices">
+    <div class="card price">
+      <h3>Free</h3>
+      <div class="amount">$0</div>
+      <p>For people starting their journey.</p>
+      <ul>
+        <li>Basic dashboard</li>
+        <li>Limited publishing</li>
+        <li>Basic content tools</li>
+      </ul>
+      <a href="mailto:hello@viralora.com" class="btn outline">Get Started</a>
+    </div>
+    <div class="card price featured">
+      <h3>Pro</h3>
+      <div class="amount">Coming soon</div>
+      <p>For serious content creators.</p>
+      <ul>
+        <li>Advanced AI tools</li>
+        <li>Multi-platform publishing</li>
+        <li>Content scheduling</li>
+        <li>Performance analytics</li>
+      </ul>
+      <a href="mailto:hello@viralora.com" class="btn">Coming Soon</a>
+    </div>
+    <div class="card price">
+      <h3>Business</h3>
+      <div class="amount">Coming soon</div>
+      <p>For brands and growing teams.</p>
+      <ul>
+        <li>Advanced management</li>
+        <li>Team collaboration</li>
+        <li>Advanced analytics</li>
+        <li>Business tools</li>
+      </ul>
+      <a href="mailto:hello@viralora.com" class="btn outline">Coming Soon</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">✦ VIRAL<span style="color:#a978ff">ORA</span></div>
+  <p>Create Once. Reach Everywhere.</p>
+  <p style="margin-top:15px;font-size:12px">
+    © 2026 VIRALORA. All rights reserved.
+  </p>
+  <p style="font-size:11px;margin-top:8px">
+    Independent platform. Social media trademarks belong to their owners.
+  </p>
+</footer>
+
+<script>
+function generateTags(){
+  const topic=document.getElementById("topic").value.trim();
+  const result=document.getElementById("result");
+  if(!topic){
+    result.textContent="Please enter your video topic first.";
+    return;
+  }
+  const words=topic.toLowerCase().match(/[a-z0-9]+/g)||[];
+  const tags=[...new Set(words)].slice(0,5).map(w=>"#"+w);
+  result.innerHTML="<strong>Suggested topic hashtags:</strong><br>"+
+    tags.join(" ")+"<br><br>#ContentCreator #Trending";
+}
+</script>
+
+</body>
+</html>
+
